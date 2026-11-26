@@ -1,0 +1,31 @@
+==============================================================
+  PANDUAN SINGKAT: STANDAR FORMAT WORD (OFFLINE .BAT)
+==============================================================
+
+CARA PAKAI (BISA TANPA INTERNET / 100% OFFLINE):
+
+Cara 1 (Klik 2x Langsung):
+  1. Pastikan file Word (.docx) yang mau dirapikan SUDAH DITUTUP di Microsoft Word.
+  2. Klik 2x file "Rapikan_Word_Standar.bat".
+  3. Akan muncul jendela pilih file — pilih 1 atau beberapa file .docx sekaligus, lalu klik Open.
+  4. Tunggu beberapa detik sampai muncul notifikasi "Sukses!".
+
+Cara 2 (Drag & Drop):
+  1. Tutup dulu file .docx di Microsoft Word.
+  2. Seret (drag) file .docx langsung ke atas ikon "Rapikan_Word_Standar.bat".
+
+APA SAJA YANG OTOMATIS DIRAPIKAN:
+  - Kertas A4 & Margin Standar (Atas 2cm, Bawah 2cm, Kiri 2,5cm, Kanan 2cm).
+  - Font diseragamkan ke Times New Roman hitam (tanpa menghilangkan Bold / Italic).
+  - Hapus spasi / enter kosong berlebih di dalam sel tabel & antar-tabel.
+  - Baris kedua poin (•, ✓, -, 1., 2., dst.) otomatis sejajar tepat di bawah huruf pertama atas.
+  - Blok tanda tangan sebaris (Mengetahui, Kepala ... Guru Kelas) otomatis dirapikan dengan jarak 5 enter.
+  - Tabel dikunci rapi sesuai lebar kertas (tulisan "No" tidak terpisah, header biru lembut #D9E1F2,
+    baris Total/Jumlah #FFF2CC, garis tunggal tajam, serta aman untuk KOP surat & sel merge).
+  - Seluruh Comments dibersihkan otomatis sampai 0.
+  - File asli sebelum diedit otomatis di-backup ke dalam folder "Backup_Word".
+
+CATATAN:
+  Skrip offline ini bekerja berdasarkan aturan tata letak baku (otomatis). Jika suatu saat kamu
+  menulis instruksi kalimat khusus/unik di dalam comment (misal minta mengubah isi kalimat atau
+  revisi materi), gunakan Antigravity supaya instruksi kalimatnya bisa dibaca oleh AI.
